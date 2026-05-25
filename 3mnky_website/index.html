@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3MNKY — Premium Menswear</title>
+  <meta name="description" content="3MNKY is a premium menswear brand crafting refined, bold, and timeless clothing for the modern man. Explore our collections of tailored suits, jackets, and essential wardrobe pieces." />
+  <meta name="keywords" content="3MNKY, premium menswear, luxury men fashion, tailored suits, men's clothing, designer jackets" />
+  <meta property="og:title" content="3MNKY — Premium Menswear" />
+  <meta property="og:description" content="Crafted for the discerning man. Premium menswear that defines modern masculinity." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== LOADER ===================== -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <span class="loader-logo">3MNKY</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ===================== NAV ===================== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-inner">
+      <button id="menu-toggle" class="menu-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <a href="#hero" class="nav-logo" aria-label="3MNKY Home">3MNKY</a>
+      <div class="nav-links">
+        <a href="#products" class="nav-link">Catalog</a>
+        <a href="#about" class="nav-link">Our Story</a>
+      </div>
+      <div class="nav-actions">
+        <a href="#inquire" class="btn btn-ghost-sm header-inquire-btn">Inquire</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== MOBILE MENU ===================== -->
+  <div id="mobile-menu" class="mobile-menu">
+    <button id="menu-close" class="menu-close" aria-label="Close menu">✕</button>
+    <nav class="mobile-nav">
+      <a href="#products" class="mobile-nav-link">Catalog</a>
+      <a href="#about" class="mobile-nav-link">Our Story</a>
+    </nav>
+    <div class="mobile-menu-footer">
+      <p>Crafted for the discerning man.</p>
+    </div>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero" class="hero">
+    <div class="hero-media">
+      <img src="website_images/shirt_19.jpeg" alt="3MNKY Premium Menswear Hero" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-line"></span>
+        <span class="eyebrow-text">SS 2026 Collection</span>
+        <span class="eyebrow-line"></span>
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line">Define</span>
+        <span class="title-line italic">Your</span>
+        <span class="title-line">Standard</span>
+      </h1>
+      <p class="hero-subtitle">Premium menswear engineered for the man who demands excellence in every thread.</p>
+      <div class="hero-cta">
+        <a href="#products" class="btn btn-primary">Explore Catalog</a>
+        <a href="#inquire" class="btn btn-ghost">Custom Consultation</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">2018</span>
+        <span class="stat-label">Est.</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num">100%</span>
+        <span class="stat-label">Premium Fabrics</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num">50+</span>
+        <span class="stat-label">Countries</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MARQUEE ===================== -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <div class="marquee-content">
+        <span>NEW ARRIVALS</span><span class="marquee-dot">◆</span>
+        <span>SS 2026</span><span class="marquee-dot">◆</span>
+        <span>LIMITED EDITION</span><span class="marquee-dot">◆</span>
+        <span>PREMIUM FABRICS</span><span class="marquee-dot">◆</span>
+        <span>TAILORED EXCELLENCE</span><span class="marquee-dot">◆</span>
+        <span>3MNKY SIGNATURE</span><span class="marquee-dot">◆</span>
+        <span>NEW ARRIVALS</span><span class="marquee-dot">◆</span>
+        <span>SS 2026</span><span class="marquee-dot">◆</span>
+        <span>LIMITED EDITION</span><span class="marquee-dot">◆</span>
+        <span>PREMIUM FABRICS</span><span class="marquee-dot">◆</span>
+        <span>TAILORED EXCELLENCE</span><span class="marquee-dot">◆</span>
+        <span>3MNKY SIGNATURE</span><span class="marquee-dot">◆</span>
+      </div>
+    </div>
+  </div>
+
+
+
+  <!-- ===================== FEATURED PRODUCTS ===================== -->
+  <section id="products" class="products section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Curated Selection</span>
+        <h2 class="section-title">The Catalog</h2>
+        <p class="section-desc">Explore our custom-curated digital lookbook. Select any silhouette to request specific details or tailored fittings.</p>
+      </div>
+      <div class="products-filter">
+        <button class="filter-btn active" data-filter="all" id="filter-all">All Pieces</button>
+        <button class="filter-btn" data-filter="formal" id="filter-formal">Formal &amp; Luxe</button>
+        <button class="filter-btn" data-filter="casual" id="filter-casual">Premium Casuals</button>
+        <button class="filter-btn" data-filter="minimalist" id="filter-minimalist">Minimalist Essentials</button>
+      </div>
+      <div class="products-grid" id="products-grid">
+
+        <!-- Item 01 -->
+        <div class="product-card" data-category="casual">
+          <div class="product-img-wrap">
+            <img src="website_images/shirt_01.jpeg" alt="Light Mint Green Foliage Pattern Casual Shirt" loading="lazy" />
+            <div class="product-overlay">
+              <a href="#inquire" class="quick-add-btn inquire-trigger-btn" data-product="Light Mint Green Foliage Pattern Casual Shirt">Inquire Now</a>
+            </div>
+            <span class="product-badge">Bestseller</span>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Premium Casuals</span>
+            </div>
+            <h3 class="product-name">Light Mint Green Foliage Pattern Casual Shirt</h3>
+            <div class="product-sizes">
+              <span class="size-chip">38</span><span class="size-chip">40</span><span class="size-chip">42</span><span class="size-chip">44</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 02 -->
+        <div class="product-card" data-category="casual">
+          <div class="product-img-wrap">
+            <img src="website_images/shirt_02.jpeg" alt="Mist Grey Foliage Print Smart-Casual Shirt" loading="lazy" />
+            <div class="product-overlay">
+              <a href="#inquire" class="quick-add-btn inquire-trigger-btn" data-product="Mist Grey Foliage Print Smart-Casual Shirt">Inquire Now</a>
+            </div>
+            <span class="product-badge new-badge">New</span>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Premium Casuals</span>
+            </div>
+            <h3 class="product-name">Mist Grey Foliage Print Smart-Casual Shirt</h3>
+            <div class="product-sizes">
+              <span class="size-chip">S</span><span class="size-chip">M</span><span class="size-chip">L</span><span class="size-chip">XL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 03 -->
+        <div class="product-card" data-category="casual">
+          <div class="product-img-wrap">
+            <img src="website_images/shirt_03.jpeg" alt="Off-White and Charcoal Checked Linen Shirt" loading="lazy" />
+            <div class="product-overlay">
+              <a href="#inquire" class="quick-add-btn inquire-trigger-btn" data-product="Off-White and Charcoal Checked Linen Shirt">Inquire Now</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Premium Casuals</span>
+            </div>
+            <h3 class="product-name">Off-White and Charcoal Checked Linen Shirt</h3>
+            <div class="product-sizes">
+              <span class="size-chip">XS</span><span class="size-chip">S</span><span class="size-chip">M</span><span class="size-chip">L</span><span class="size-chip">XL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 04 -->
+        <div class="product-card" data-category="formal">
+          <div class="product-img-wrap">
+            <img src="website_images/shirt_04.jpeg" alt="Enovate Burgundy Lyocell Linen Mandarin Shirt" loading="lazy" />
+            <div class="product-overlay">
+              <a href="#inquire" class="quick-add-btn inquire-trigger-btn" data-product="Enovate Burgundy Lyocell Linen Mandarin Shirt">Inquire Now</a>
+            </div>
+            <span class="product-badge limited-badge">Limited</span>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Formal &amp; Luxe</span>
+            </div>
+            <h3 class="product-name">Enovate Burgundy Lyocell Linen Mandarin Shirt</h3>
+            <div class="product-sizes">
+              <span class="size-chip">M</span><span class="size-chip">L</span><span class="size-chip">XL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 05 -->
+        <div class="product-card" data-category="minimalist">
+          <div class="product-img-wrap">
+            <img src="website_images/shirt_05.jpeg" alt="Crimson Red Brushed Cotton Button-Down Shirt" loading="lazy" />
+            <div class="product-overlay">
+              <a href="#inquire" class="quick-add-btn inquire-trigger-btn" data-product="Crimson Red Brushed Cotton Button-Down Shirt">Inquire Now</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Minimalist Essentials</span>
+            </div>
+            <h3 class="product-name">Crimson Red Brushed Cotton Button-Down Shirt</h3>
+            <div class="product-sizes">
+              <span class="size-chip">S</span><span class="size-chip">M</span><span class="size-chip">L</span><span class="size-chip">XL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 06 -->
+        <div class="product-card" data-category="casual">
+          <div class="product-img-wrap">
+            <img src="website_images/shirt_06.jpeg" alt="Broad Striped Cream and Rust Casual Shirt" loading="lazy" />
+            <div class="product-overlay">
+              <a href="#inquire" class="quick-add-btn inquire-trigger-btn" data-product="Broad Striped Cream and Rust Casual Shirt">Inquire Now</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Premium Casuals</span>
+            </div>
+            <h3 class="product-name">Broad Striped Cream and Rust Casual Shirt</h3>
+            <div class="product-sizes">
+              <span class="size-chip">S</span><span class="size-chip">M</span><span class="size-chip">L</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 07 -->
+        <div class="product-card" data-category="formal">
+          <div class="product-img-wrap">
+            <img src="website_images/shirt_07.jpeg" alt="Enovate Sage Green and White Tailored Linen Striped Shirt" loading="lazy" />
+            <div class="product-overlay">
+              <a href="#inquire" class="quick-add-btn inquire-trigger-btn" data-product="Enovate Sage Green and White Tailored Linen Striped Shirt">Inquire Now</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Formal &amp; Luxe</span>
+            </div>
+            <h3 class="product-name">Enovate Sage Green and White Tailored Linen Striped Shirt</h3>
+            <div class="product-sizes">
+              <span class="size-chip">38</span><span class="size-chip">40</span><span class="size-chip">42</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 08 -->
+        <div class="product-card" data-category="formal">
+          <div class="product-img-wrap">
+            <img src="website_images/shirt_08.jpeg" alt="Enovate Slate Grey and Off-White Striped Linen Shirt" loading="lazy" />
+            <div class="product-overlay">
+              <a href="#inquire" class="quick-add-btn inquire-trigger-btn" data-product="Enovate Slate Grey and Off-White Striped Linen Shirt">Inquire Now</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Formal &amp; Luxe</span>
+            </div>
+            <h3 class="product-name">Enovate Slate Grey and Off-White Striped Linen Shirt</h3>
+            <div class="product-sizes">
+              <span class="size-chip">M</span><span class="size-chip">L</span><span class="size-chip">XL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 09 -->
+        <div class="product-card" data-category="casual">
+          <div class="product-img-wrap">
+            <img src="website_images/shirt_09.jpeg" alt="Beige and Muted Blue Checked Cotton Shirt" loading="lazy" />
+            <div class="product-overlay">
+              <a href="#inquire" class="quick-add-btn inquire-trigger-btn" data-product="Beige and Muted Blue Checked Cotton Shirt">Inquire Now</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Premium Casuals</span>
+            </div>
+            <h3 class="product-name">Beige and Muted Blue Checked Cotton Shirt</h3>
+            <div class="product-sizes">
+              <span class="size-chip">S</span><span class="size-chip">M</span><span class="size-chip">L</span><span class="size-chip">XL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 10 -->
+        <div class="product-card" data-category="casual">
+          <div class="product-img-wrap">
+            <img src="website_images/shirt_10.jpeg" alt="Mint Sage Green Foliage Pattern Linen Shirt" loading="lazy" />
+            <div class="product-overlay">
+              <a href="#inquire" class="quick-add-btn inquire-trigger-btn" data-product="Mint Sage Green Foliage Pattern Linen Shirt">Inquire Now</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Premium Casuals</span>
+            </div>
+            <h3 class="product-name">Mint Sage Green Foliage Pattern Linen Shirt</h3>
+            <div class="product-sizes">
+              <span class="size-chip">38</span><span class="size-chip">40</span><span class="size-chip">42</span><span class="size-chip">44</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 11 -->
+        <div class="product-card" data-category="casual">
+          <div class="product-img-wrap">
+            <img src="website_images/shirt_11.jpeg" alt="Enovate Pale Mint Checked Oxford Shirt" loading="lazy" />
+            <div class="product-overlay">
+              <a href="#inquire" class="quick-add-btn inquire-trigger-btn" data-product="Enovate Pale Mint Checked Oxford Shirt">Inquire Now</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Premium Casuals</span>
+            </div>
+            <h3 class="product-name">Enovate Pale Mint Checked Oxford Shirt</h3>
+            <div class="product-sizes">
+              <span class="size-chip">S</span><span class="size-chip">M</span><span class="size-chip">L</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 12 -->
+        <div class="product-card" data-category="casual">
+          <div class="product-img-wrap">
+            <img src="website_images/shirt_12.jpeg" alt="Enovate Deep Ocean Blue Checked Oxford Shirt" loading="lazy" />
+            <div class="product-overlay">
+              <a href="#inquire" class="quick-add-btn inquire-trigger-btn" data-product="Enovate Deep Ocean Blue Checked Oxford Shirt">Inquire Now</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Premium Casuals</span>
+            </div>
+            <h3 class="product-name">Enovate Deep Ocean Blue Checked Oxford Shirt</h3>
+            <div class="product-sizes">
+              <span class="size-chip">M</span><span class="size-chip">L</span><span class="size-chip">XL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 13 -->
+        <div class="product-card" data-category="casual">
+          <div class="product-img-wrap">
+            <img src="website_images/shirt_13.jpeg" alt="Enovate Blush Pink and White Checked Oxford Shirt" loading="lazy" />
+            <div class="product-overlay">
+              <a href="#inquire" class="quick-add-btn inquire-trigger-btn" data-product="Enovate Blush Pink and White Checked Oxford Shirt">Inquire Now</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Premium Casuals</span>
+            </div>
+            <h3 class="product-name">Enovate Blush Pink and White Checked Oxford Shirt</h3>
+            <div class="product-sizes">
+              <span class="size-chip">38</span><span class="size-chip">40</span><span class="size-chip">42</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 14 -->
+        <div class="product-card" data-category="casual">
+          <div class="product-img-wrap">
+            <img src="website_images/shirt_14.jpeg" alt="Light Olive Foliage Print Linen Summer Shirt" loading="lazy" />
+            <div class="product-overlay">
+              <a href="#inquire" class="quick-add-btn inquire-trigger-btn" data-product="Light Olive Foliage Print Linen Summer Shirt">Inquire Now</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Premium Casuals</span>
+            </div>
+            <h3 class="product-name">Light Olive Foliage Print Linen Summer Shirt</h3>
+            <div class="product-sizes">
+              <span class="size-chip">S</span><span class="size-chip">M</span><span class="size-chip">L</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 15 -->
+        <div class="product-card" data-category="minimalist">
+          <div class="product-img-wrap">
+            <img src="website_images/shirt_15.jpeg" alt="Enovate Olive Sage Striped Linen Shirt" loading="lazy" />
+            <div class="product-overlay">
+              <a href="#inquire" class="quick-add-btn inquire-trigger-btn" data-product="Enovate Olive Sage Striped Linen Shirt">Inquire Now</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Minimalist Essentials</span>
+            </div>
+            <h3 class="product-name">Enovate Olive Sage Striped Linen Shirt</h3>
+            <div class="product-sizes">
+              <span class="size-chip">S</span><span class="size-chip">M</span><span class="size-chip">L</span><span class="size-chip">XL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 16 -->
+        <div class="product-card" data-category="casual">
+          <div class="product-img-wrap">
+            <img src="website_images/shirt_16.jpeg" alt="Enovate Charcoal Checked Oxford Cotton Shirt" loading="lazy" />
+            <div class="product-overlay">
+              <a href="#inquire" class="quick-add-btn inquire-trigger-btn" data-product="Enovate Charcoal Checked Oxford Cotton Shirt">Inquire Now</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Premium Casuals</span>
+            </div>
+            <h3 class="product-name">Enovate Charcoal Checked Oxford Cotton Shirt</h3>
+            <div class="product-sizes">
+              <span class="size-chip">38</span><span class="size-chip">40</span><span class="size-chip">42</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 17 -->
+        <div class="product-card" data-category="casual">
+          <div class="product-img-wrap">
+            <img src="website_images/shirt_17.jpeg" alt="Enovate Soft Silver-Grey Checked Oxford Shirt" loading="lazy" />
+            <div class="product-overlay">
+              <a href="#inquire" class="quick-add-btn inquire-trigger-btn" data-product="Enovate Soft Silver-Grey Checked Oxford Shirt">Inquire Now</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Premium Casuals</span>
+            </div>
+            <h3 class="product-name">Enovate Soft Silver-Grey Checked Oxford Shirt</h3>
+            <div class="product-sizes">
+              <span class="size-chip">S</span><span class="size-chip">M</span><span class="size-chip">L</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 18 -->
+        <div class="product-card" data-category="minimalist">
+          <div class="product-img-wrap">
+            <img src="website_images/shirt_18.jpeg" alt="Enovate Soft Sage Green Striped Linen Shirt" loading="lazy" />
+            <div class="product-overlay">
+              <a href="#inquire" class="quick-add-btn inquire-trigger-btn" data-product="Enovate Soft Sage Green Striped Linen Shirt">Inquire Now</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <div class="product-meta">
+              <span class="product-category">Minimalist Essentials</span>
+            </div>
+            <h3 class="product-name">Enovate Soft Sage Green Striped Linen Shirt</h3>
+            <div class="product-sizes">
+              <span class="size-chip">XS</span><span class="size-chip">S</span><span class="size-chip">M</span><span class="size-chip">L</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BRAND STATEMENT ===================== -->
+  <section class="brand-statement">
+    <div class="statement-content">
+      <div class="statement-text-wrap">
+        <h2 class="statement-headline">
+          <span class="sh-line">Not Just</span>
+          <span class="sh-line sh-italic">Clothing.</span>
+          <span class="sh-line">A Statement.</span>
+        </h2>
+      </div>
+      <div class="statement-side">
+        <p class="statement-body">3MNKY was born from a simple belief — that a man's wardrobe should be as carefully considered as his ambitions. Every stitch, every fabric, every silhouette is a deliberate act of self-expression.</p>
+        <a href="#about" class="btn btn-outline-gold">Our Philosophy</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-img-wrap">
+            <img src="website_images/shirt_19.jpeg" alt="3MNKY Brand Story" loading="lazy" />
+          </div>
+          <div class="about-tag-card">
+            <span class="atc-year">2018</span>
+            <span class="atc-text">Since</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="section-tag">Our Story</span>
+          <h2 class="about-title">Built for Men Who<br /><em>Refuse to Settle</em></h2>
+          <p class="about-text">3MNKY was founded in 2018 with a singular obsession: to create menswear that doesn't compromise between style and substance. We source only the finest materials — Italian wools, Japanese selvedge denim, Portuguese cotton — and work with master tailors to bring each piece to life.</p>
+          <p class="about-text">We believe the modern man deserves clothing that performs as hard as he does. Every 3MNKY piece is built to move with you through boardrooms, city streets, and everywhere in between.</p>
+          <div class="about-pillars">
+            <div class="pillar">
+              <div class="pillar-icon">✦</div>
+              <div>
+                <h4>Premium Materials</h4>
+                <p>Sourced from the world's finest mills and tanneries.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">✦</div>
+              <div>
+                <h4>Master Craft</h4>
+                <p>Each piece handcrafted by artisans with decades of experience.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">✦</div>
+              <div>
+                <h4>Timeless Design</h4>
+                <p>Built to outlast trends and define your personal legacy.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== INQUIRE SECTION ===================== -->
+  <section id="inquire" class="inquire section">
+    <div class="container">
+      <div class="about-grid" style="grid-template-columns: 1fr 1fr; align-items: start;">
+        <div>
+          <span class="section-tag">Direct Line</span>
+          <h2 class="about-title" style="margin-bottom:1.5rem;">Catalog Inquiry</h2>
+          <p class="about-text" style="font-size:1.15rem;">Interested in customized measurements, private viewings, or specific styles? Fill out the details below, and our brand concierge will reach out within 24 hours.</p>
+          <div class="about-pillars" style="margin-top:2rem; padding-top:2rem;">
+            <div class="pillar">
+              <div class="pillar-icon">✉</div>
+              <div>
+                <h4>Email</h4>
+                <p>concierge@3mnky.com</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">☎</div>
+              <div>
+                <h4>Direct WhatsApp</h4>
+                <p>+91 98765 43210</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style="background:var(--bg-secondary); padding:3rem; border: 1px solid rgba(255,255,255,0.03);">
+          <form id="inquiry-form" class="newsletter-form" style="display:flex; flex-direction:column; gap:1.5rem;">
+            <div>
+              <label for="inq-name" style="display:block; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.5rem; color:var(--text-secondary);">Your Name</label>
+              <input type="text" id="inq-name" required style="width:100%; background:var(--bg-tertiary); border:1px solid rgba(255,255,255,0.1); padding:1rem; color:white; font-family:var(--font-sans);" />
+            </div>
+            <div>
+              <label for="inq-phone" style="display:block; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.5rem; color:var(--text-secondary);">Phone / WhatsApp Number</label>
+              <input type="tel" id="inq-phone" required style="width:100%; background:var(--bg-tertiary); border:1px solid rgba(255,255,255,0.1); padding:1rem; color:white; font-family:var(--font-sans);" />
+            </div>
+            <div>
+              <label for="inq-item" style="display:block; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.5rem; color:var(--text-secondary);">Product Interest</label>
+              <select id="inq-item" style="width:100%; background:var(--bg-tertiary); border:1px solid rgba(255,255,255,0.1); padding:1rem; color:white; font-family:var(--font-sans); cursor:pointer;">
+                <option value="General Brand Inquiry">General Brand Inquiry</option>
+                <option value="Light Mint Green Foliage Pattern Casual Shirt">Light Mint Green Foliage Pattern Casual Shirt</option>
+                <option value="Mist Grey Foliage Print Smart-Casual Shirt">Mist Grey Foliage Print Smart-Casual Shirt</option>
+                <option value="Off-White and Charcoal Checked Linen Shirt">Off-White and Charcoal Checked Linen Shirt</option>
+                <option value="Enovate Burgundy Lyocell Linen Mandarin Shirt">Enovate Burgundy Lyocell Linen Mandarin Shirt</option>
+                <option value="Crimson Red Brushed Cotton Button-Down Shirt">Crimson Red Brushed Cotton Button-Down Shirt</option>
+                <option value="Broad Striped Cream and Rust Casual Shirt">Broad Striped Cream and Rust Casual Shirt</option>
+                <option value="Enovate Sage Green and White Tailored Linen Striped Shirt">Enovate Sage Green and White Tailored Linen Striped Shirt</option>
+                <option value="Enovate Slate Grey and Off-White Striped Linen Shirt">Enovate Slate Grey and Off-White Striped Linen Shirt</option>
+                <option value="Beige and Muted Blue Checked Cotton Shirt">Beige and Muted Blue Checked Cotton Shirt</option>
+                <option value="Mint Sage Green Foliage Pattern Linen Shirt">Mint Sage Green Foliage Pattern Linen Shirt</option>
+                <option value="Enovate Pale Mint Checked Oxford Shirt">Enovate Pale Mint Checked Oxford Shirt</option>
+                <option value="Enovate Deep Ocean Blue Checked Oxford Shirt">Enovate Deep Ocean Blue Checked Oxford Shirt</option>
+                <option value="Enovate Blush Pink and White Checked Oxford Shirt">Enovate Blush Pink and White Checked Oxford Shirt</option>
+                <option value="Light Olive Foliage Print Linen Summer Shirt">Light Olive Foliage Print Linen Summer Shirt</option>
+                <option value="Enovate Olive Sage Striped Linen Shirt">Enovate Olive Sage Striped Linen Shirt</option>
+                <option value="Enovate Charcoal Checked Oxford Cotton Shirt">Enovate Charcoal Checked Oxford Cotton Shirt</option>
+                <option value="Enovate Soft Silver-Grey Checked Oxford Shirt">Enovate Soft Silver-Grey Checked Oxford Shirt</option>
+                <option value="Enovate Soft Sage Green Striped Linen Shirt">Enovate Soft Sage Green Striped Linen Shirt</option>
+              </select>
+            </div>
+            <div>
+              <label for="inq-message" style="display:block; font-size:0.75rem; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.5rem; color:var(--text-secondary);">Specific Requirements (Optional)</label>
+              <textarea id="inq-message" rows="4" style="width:100%; background:var(--bg-tertiary); border:1px solid rgba(255,255,255,0.1); padding:1rem; color:white; font-family:var(--font-sans); resize:none;"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="margin-top:1rem; width:100%;">Submit Inquiry</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="footer-logo">3MNKY</span>
+          <p class="footer-tagline">Premium Menswear.<br />Uncompromising Standards.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter/X">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-1.96C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 1.96A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1C5.12 19.56 12 19.56 12 19.56s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-1.95 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Collection</h4>
+          <ul>
+            <li><a href="#products">New Arrivals</a></li>
+            <li><a href="#products">Signature Suits</a></li>
+            <li><a href="#products">Leather Jackets</a></li>
+            <li><a href="#products">Premium Tees</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#">Artisans</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Sustainability</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="#inquire">Book a Consultation</a></li>
+            <li><a href="#inquire">Custom Tailoring</a></li>
+            <li><a href="#inquire">Care Services</a></li>
+            <li><a href="#inquire">Inquiries Hub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 3MNKY Menswear. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== TOAST ===================== -->
+  <div id="toast" class="toast" role="alert" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
